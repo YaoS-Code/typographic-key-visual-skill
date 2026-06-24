@@ -1,0 +1,4 @@
+interface:
+  display_name: "Typographic Key Visual"
+  short_description: "Generate typography-first visual prompts"
+  default_prompt: "Use $typographic-key-visual to create a typography-first key visual prompt for this keyword."
